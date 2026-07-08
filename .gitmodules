@@ -1,0 +1,3 @@
+[submodule "skills-hub"]
+	path = skills-hub
+	url = https://github.com/qufei1993/skills-hub.git

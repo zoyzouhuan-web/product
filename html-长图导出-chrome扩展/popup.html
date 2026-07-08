@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="panel">
+    <h1>HTML 长图导出</h1>
+
+    <div class="row">
+      <span class="label">页面</span>
+      <span class="value" id="pageUrl" title="">—</span>
+    </div>
+
+    <div class="row">
+      <span class="label">宽度</span>
+      <span class="value" id="pageWidth">—</span>
+    </div>
+
+    <div class="row">
+      <span class="label">倍率</span>
+      <div class="radio-group" id="scaleGroup">
+        <label><input type="radio" name="scale" value="1"> 1x</label>
+        <label><input type="radio" name="scale" value="2" checked> 2x</label>
+      </div>
+    </div>
+
+    <button id="exportBtn" class="primary">导出长图</button>
+
+    <div id="status" class="status hidden"></div>
+
+    <div id="filePerm" class="notice hidden">
+      检测到本地 <code>file://</code> 页面，但当前未授予文件访问权限。
+      <button id="openPermBtn" class="link">去开启 →</button>
+    </div>
+
+    <div class="footer">
+      截图过程中浏览器顶部会出现"调试"黄条，结束后自动消失。
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
